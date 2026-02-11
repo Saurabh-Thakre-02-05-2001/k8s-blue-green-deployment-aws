@@ -60,11 +60,13 @@ hostnamectl set-hostname kops
 sudo -i
 
 3️⃣ Kubernetes & kOps Installation
+```
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
 wget https://github.com/kubernetes/kops/releases/download/v1.32.0/kops-linux-amd64
 chmod +x kubectl kops-linux-amd64
 mv kubectl /usr/local/bin/
 mv kops-linux-amd64 /usr/local/bin/kops
+```
 
 Update PATH:
 export PATH=$PATH:/usr/local/bin/
